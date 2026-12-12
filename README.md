@@ -5,6 +5,7 @@
 ### 📌 Project Overview
 
 A passive, OSINT only external security assessment of a live domain (`client-domain.com`), done as a cybersecurity internship practical task framed as a vendor risk assessment for a client's security steering committee. Passive means no active scanning or probing of the target's systems. Everything here comes from public DNS lookups, WHOIS records, certificate transparency logs, third party scanning services, and simply loading public pages in a browser the way any visitor would.
+> 📄 **[Download the full project portfolio document →](./client-passive-security-assessment.pdf)**
 
 ### 🧰 Tools Used
 
