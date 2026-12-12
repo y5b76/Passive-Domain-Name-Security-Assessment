@@ -70,26 +70,6 @@ A handful of other subdomains from crt.sh, such as `webmail.`, `webdisk.`, and `
 
 **Recommendation:** put the staging environment behind VPN or IP allowlisting and keep it out of public indexing; protect the cPanel login with two factor authentication and IP allowlisting.
 
-### 📸 Screenshots
-
-| # | File | Description |
-|---|---|---|
-| 1 | ![Fig1](screenshots/01-dig-any-query.png) | `dig ANY` returning the RFC 8482 placeholder |
-| 2 | ![Fig1](screenshots/02-dig-a-record.png) | A record lookup |
-| 3 | ![Fig1](screenshots/03-dig-mx-record.png) | MX record lookup |
-| 4 | ![Fig1](screenshots/04-dig-ns-record.png) | NS record lookup |
-| 5 | ![Fig1](screenshots/05-dig-txt-record.png) | TXT record lookup (SPF, verification tokens) |
-| 6 | ![Fig1](screenshots/06-dig-soa-record.png) | SOA record lookup |
-| 7 | ![Fig1](screenshots/07-dig-dmarc-record.png) | DMARC record (`p=none`) |
-| 8 | ![Fig1](screenshots/08-dig-dkim-record.png) | DKIM record (`default` selector) |
-| 9 | ![Fig1](screenshots/09-whois-contact-info.png) | WHOIS contact/privacy information |
-| 10 | ![Fig1](screenshots/10-whois-registrar-info.png) | WHOIS registrar, dates, nameservers |
-| 11 | ![Fig1](screenshots/11-ssllabs-summary.png) | SSL Labs summary across all 4 IPs (B grade) |
-| 12 to 15 | ![Fig1](screenshots/12-15-ssllabs-detail-*.png) | SSL Labs protocol/cipher/certificate breakdown |
-| 16 to 18 | ![Fig1](screenshots/16-18-crtsh-subdomains-*.png) | crt.sh Certificate Transparency subdomain results |
-| 19 | ![Fig1](screenshots/19-stage-subdomain-live.png) | Live staging site, publicly accessible |
-| 20 | ![Fig1](screenshots/20-intern-subdomain-unresolved.png) | Unresolved dangling subdomain reference |
-
 ### ⚠️ Limitations
 
 - Assessment stayed passive end to end; no active vulnerability scanning, no authentication attempts, nothing beyond loading public pages as an ordinary visitor would.
